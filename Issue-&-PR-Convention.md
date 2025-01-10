@@ -1,13 +1,13 @@
 ### 목차
-1. [Label Usage](#label-usage)
-    - [카테고리 라벨](#1-카테고리-라벨)
-    - [상태 라벨](#2-상태-라벨)
-2. [Issue Convention](#issue-convention)
-    - [Issue 제목 규칙](#1-이슈-제목-규칙)
-    - [Issue 템플릿](#2-이슈-템플릿)
-3. [PR Convention](#pr-convention)
-    - [PR 제목 규칙](#1-pr-제목-규칙)
-    - [PR 템플릿](#2-pr-템플릿)
+> 1. [Label Usage](#label-usage)
+>     - [카테고리 라벨](#1-카테고리-라벨)
+>     - [상태 라벨](#2-상태-라벨)
+> 2. [Issue Convention](#issue-convention)
+>     - [Issue 제목 규칙](#1-이슈-제목-규칙)
+>     - [Issue 템플릿](#2-이슈-템플릿)
+> 3. [PR Convention](#pr-convention)
+>     - [PR 제목 규칙](#1-pr-제목-규칙)
+>     - [PR 템플릿](#2-pr-템플릿)
 ---
 # Label Usage
 
