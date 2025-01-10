@@ -1,3 +1,10 @@
+### 목차
+> 1. [Commit 메시지 구조](#1-commit-메시지-구조)
+> 2. [Commit Type](#2-commit-type)
+> 3. [Subject](#3-subject)
+> 4. [Body](#4-body)
+> 5. [Footer](#5-footer)
+
 # Commit Convention
 ---
 ### **예시!!**
